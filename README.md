@@ -1,8 +1,6 @@
 # 💫 About Me:
 
-- 🟢 Software Developer at **Progress Software**
-- ⚔ In the meantime, I'm working on a project for **Technical University of Sofia, College Sliven**
-- 🐣 Fun fact: **My username means "chicken" in Bulgarian**
+Software Developer at **Progress Software**. My username means "chicken"
 
 # 💻 Tech Stack:
 
@@ -20,16 +18,16 @@
 ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) 
 
 # 📊 GitHub Stats:
+
 ![](https://github-readme-stats.vercel.app/api?username=P1l3T0&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=P1l3T0&theme=radical&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=P1l3T0&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=P1l3T0&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
+![](https://github-contributor-stats.vercel.app/api?username=P1l3T0&limit=5&theme=dark&combine_all_yearly_contributions=true)
 [![](https://visitcount.itsvg.in/api?id=P1l3T0&icon=0&color=0)](https://visitcount.itsvg.in)
 
 ## 🌐 Socials:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vasil-ganev-2507a3210) 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vasil_gan3v) 
+[![YouTube](https://img.shields.io/badge/YouTube-%23E4405F.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@p1l3t0-h4f) 
