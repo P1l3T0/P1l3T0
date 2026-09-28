@@ -20,7 +20,3 @@ Software Developer at **Progress Software**. My username means "chicken"
 ![](https://github-readme-stats.vercel.app/api?username=P1l3T0&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=P1l3T0&theme=radical&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=P1l3T0&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🌐 Socials:
-
-[![YouTube](https://img.shields.io/badge/YouTube-%23E4405F.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@p1l3t0-h4f) 
