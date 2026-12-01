@@ -1,4 +1,4 @@
-Software Developer at **Progress Software**. My username means "chicken"
+Software Developer, my username means "chicken"
 
 ## 💻 Tech Stack:
 
